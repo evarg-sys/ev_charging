@@ -1,0 +1,85 @@
+{
+  "kia_ev6_84kwh_2025": {
+    "manufacturer": "Kia",
+    "model": "EV6",
+    "year": 2025,
+    "battery": { "gross_kwh": 84, "usable_kwh": 80 },
+    "efficiency": { "epa_wh_per_mile": 265, "city_factor": 0.95, "highway_factor": 1.10 },
+    "charging": {
+      "ac_max_kw": 11,
+      "dc_max_kw": 225,
+      "dc_curve": [
+        { "soc": 10, "kw": 225 },
+        { "soc": 50, "kw": 180 },
+        { "soc": 80, "kw": 120 },
+        { "soc": 90, "kw": 60 }
+      ]
+    },
+    "cold_weather_penalty": { "50F": 1.05, "32F": 1.18, "20F": 1.30, "0F": 1.45 },
+    "degradation": { "base_loss": 0.02, "annual_loss": 0.015, "max_loss": 0.25 },
+    "regen": { "city_efficiency": 0.92, "highway_efficiency": 0.98 }
+  },
+
+  "kia_ev9_99kwh_2025": {
+    "manufacturer": "Kia",
+    "model": "EV9",
+    "year": 2025,
+    "battery": { "gross_kwh": 99.8, "usable_kwh": 96 },
+    "efficiency": { "epa_wh_per_mile": 300, "city_factor": 0.95, "highway_factor": 1.15 },
+    "charging": {
+      "ac_max_kw": 10.9,
+      "dc_max_kw": 230,
+      "dc_curve": [
+        { "soc": 10, "kw": 230 },
+        { "soc": 50, "kw": 180 },
+        { "soc": 80, "kw": 130 },
+        { "soc": 90, "kw": 70 }
+      ]
+    },
+    "cold_weather_penalty": { "50F": 1.07, "32F": 1.20, "20F": 1.35, "0F": 1.50 },
+    "degradation": { "base_loss": 0.02, "annual_loss": 0.015, "max_loss": 0.25 },
+    "regen": { "city_efficiency": 0.90, "highway_efficiency": 0.97 }
+  },
+
+  "hyundai_ioniq5_77kwh_2024": {
+    "manufacturer": "Hyundai",
+    "model": "IONIQ 5",
+    "year": 2024,
+    "battery": { "gross_kwh": 77.4, "usable_kwh": 74 },
+    "efficiency": { "epa_wh_per_mile": 285, "city_factor": 0.95, "highway_factor": 1.12 },
+    "charging": {
+      "ac_max_kw": 11,
+      "dc_max_kw": 230,
+      "dc_curve": [
+        { "soc": 10, "kw": 230 },
+        { "soc": 55, "kw": 180 },
+        { "soc": 80, "kw": 120 },
+        { "soc": 90, "kw": 70 }
+      ]
+    },
+    "cold_weather_penalty": { "50F": 1.06, "32F": 1.18, "20F": 1.30, "0F": 1.45 },
+    "degradation": { "base_loss": 0.02, "annual_loss": 0.015, "max_loss": 0.25 },
+    "regen": { "city_efficiency": 0.91, "highway_efficiency": 0.97 }
+  },
+
+  "hyundai_ioniq5n_84kwh_2025": {
+    "manufacturer": "Hyundai",
+    "model": "IONIQ 5 N",
+    "year": 2025,
+    "battery": { "gross_kwh": 84, "usable_kwh": 80 },
+    "efficiency": { "epa_wh_per_mile": 340, "city_factor": 0.97, "highway_factor": 1.18 },
+    "charging": {
+      "ac_max_kw": 11,
+      "dc_max_kw": 250,
+      "dc_curve": [
+        { "soc": 10, "kw": 250 },
+        { "soc": 55, "kw": 200 },
+        { "soc": 80, "kw": 140 },
+        { "soc": 90, "kw": 80 }
+      ]
+    },
+    "cold_weather_penalty": { "50F": 1.08, "32F": 1.22, "20F": 1.35, "0F": 1.52 },
+    "degradation": { "base_loss": 0.02, "annual_loss": 0.015, "max_loss": 0.25 },
+    "regen": { "city_efficiency": 0.90, "highway_efficiency": 0.96 }
+  }
+}
